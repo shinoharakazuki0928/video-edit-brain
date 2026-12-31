@@ -1,0 +1,4 @@
+interface:
+  display_name: "動画編集ブレイン"
+  short_description: "伸びた動画の編集の型と、離脱を防ぐ技術、AIっぽく見える禁止の編集を使って、動画を編集・診断する"
+  default_prompt: "$video-edit-brain を使い、次の動画を編集してください。素材、出す場所、希望: "

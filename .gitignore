@@ -1,0 +1,11 @@
+# 自分の動画の数字、好み、発言が入る帳面（ひな形は references/learned.template.md）
+references/learned.md
+# ほかの人の動画の名前つきの表（このMacだけの控え）
+references/observed.named.md
+
+# 手元の動画を使う試し
+evals/
+
+__pycache__/
+*.pyc
+.DS_Store
